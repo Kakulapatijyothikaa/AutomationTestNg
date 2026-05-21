@@ -1,0 +1,12 @@
+com\training\framework\utils\ScreenshotsUtils.class
+com\training\framework\pages\CartPage.class
+com\training\framework\ConfigReader.class
+com\training\framework\pages\ContinuePage.class
+com\training\framework\pages\ProductPage.class
+com\training\framework\utils\WaitUtils.class
+com\training\framework\pages\LoginPage.class
+com\training\framework\utils\ConfigReader.class
+base\baseTest.class
+com\training\framework\App.class
+com\training\framework\utils\ExcelReader.class
+com\training\framework\pages\FinishPage.class
